@@ -1,0 +1,234 @@
+{
+  "dataset": "Synthea CSV sample",
+  "patient_rows": 1163,
+  "related_tables": [
+    "encounters",
+    "conditions",
+    "observations",
+    "medications",
+    "procedures",
+    "allergies",
+    "careplans",
+    "immunizations"
+  ],
+  "quasi_identifiers": [
+    "5-year age band derived from BIRTHDATE",
+    "GENDER",
+    "first two characters of ZIP"
+  ],
+  "techniques": {
+    "masking": {
+      "k_min": 1,
+      "unique_records_percent": 0.6,
+      "records_in_k_ge_2_groups_percent": 99.4,
+      "mean_relative_query_error_percent": 2.69,
+      "application_tests": {
+        "passed": 3,
+        "total": 3,
+        "pass_rate_percent": 100.0,
+        "checks": {
+          "patient_row_count_preserved": true,
+          "gender_values_nonempty": true,
+          "birthdate_format_preserved": true
+        }
+      },
+      "query_results": {
+        "Q01_patient_count": 1163.0,
+        "Q02_gender_distinct": 2.0,
+        "Q03_race_distinct": 6.0,
+        "Q04_ethnicity_distinct": 2.0,
+        "Q05_marital_distinct": 3.0,
+        "Q06_city_distinct": 256.0,
+        "Q07_state_distinct": 1.0,
+        "Q08_county_distinct": 13.0,
+        "Q09_birth_year_groups": 104.0,
+        "Q10_zip_distinct": 224.0,
+        "Q11_ssn_nonempty": 1163.0,
+        "Q12_drivers_nonempty": 1163.0,
+        "Q13_passport_nonempty": 1163.0,
+        "Q14_first_nonempty": 1163.0,
+        "Q15_last_nonempty": 1163.0,
+        "Q16_address_nonempty": 1163.0,
+        "Q17_patient_id_distinct": 1163.0,
+        "Q18_patient_id_nonempty": 1163.0,
+        "Q19_gender_count_f": 616.0,
+        "Q20_gender_count_m": 547.0
+      }
+    },
+    "pseudonymisation": {
+      "k_min": 1,
+      "unique_records_percent": 0.6,
+      "records_in_k_ge_2_groups_percent": 99.4,
+      "mean_relative_query_error_percent": 0.0,
+      "application_tests": {
+        "passed": 3,
+        "total": 3,
+        "pass_rate_percent": 100.0,
+        "checks": {
+          "patient_row_count_preserved": true,
+          "gender_values_nonempty": true,
+          "birthdate_format_preserved": true
+        }
+      },
+      "query_results": {
+        "Q01_patient_count": 1163.0,
+        "Q02_gender_distinct": 2.0,
+        "Q03_race_distinct": 6.0,
+        "Q04_ethnicity_distinct": 2.0,
+        "Q05_marital_distinct": 3.0,
+        "Q06_city_distinct": 256.0,
+        "Q07_state_distinct": 1.0,
+        "Q08_county_distinct": 13.0,
+        "Q09_birth_year_groups": 104.0,
+        "Q10_zip_distinct": 224.0,
+        "Q11_ssn_nonempty": 1163.0,
+        "Q12_drivers_nonempty": 948.0,
+        "Q13_passport_nonempty": 887.0,
+        "Q14_first_nonempty": 1163.0,
+        "Q15_last_nonempty": 1163.0,
+        "Q16_address_nonempty": 1163.0,
+        "Q17_patient_id_distinct": 1163.0,
+        "Q18_patient_id_nonempty": 1163.0,
+        "Q19_gender_count_f": 616.0,
+        "Q20_gender_count_m": 547.0
+      }
+    },
+    "generalisation": {
+      "k_min": 1,
+      "unique_records_percent": 0.6,
+      "records_in_k_ge_2_groups_percent": 99.4,
+      "mean_relative_query_error_percent": 14.53,
+      "application_tests": {
+        "passed": 3,
+        "total": 3,
+        "pass_rate_percent": 100.0,
+        "checks": {
+          "patient_row_count_preserved": true,
+          "gender_values_nonempty": true,
+          "birthdate_format_preserved": true
+        }
+      },
+      "query_results": {
+        "Q01_patient_count": 1163.0,
+        "Q02_gender_distinct": 2.0,
+        "Q03_race_distinct": 6.0,
+        "Q04_ethnicity_distinct": 2.0,
+        "Q05_marital_distinct": 3.0,
+        "Q06_city_distinct": 1.0,
+        "Q07_state_distinct": 1.0,
+        "Q08_county_distinct": 1.0,
+        "Q09_birth_year_groups": 104.0,
+        "Q10_zip_distinct": 3.0,
+        "Q11_ssn_nonempty": 1163.0,
+        "Q12_drivers_nonempty": 948.0,
+        "Q13_passport_nonempty": 887.0,
+        "Q14_first_nonempty": 1163.0,
+        "Q15_last_nonempty": 1163.0,
+        "Q16_address_nonempty": 1163.0,
+        "Q17_patient_id_distinct": 1163.0,
+        "Q18_patient_id_nonempty": 1163.0,
+        "Q19_gender_count_f": 616.0,
+        "Q20_gender_count_m": 547.0
+      }
+    },
+    "synthetic_replacement": {
+      "k_min": 1,
+      "unique_records_percent": 0.26,
+      "records_in_k_ge_2_groups_percent": 99.74,
+      "mean_relative_query_error_percent": 4.56,
+      "application_tests": {
+        "passed": 3,
+        "total": 3,
+        "pass_rate_percent": 100.0,
+        "checks": {
+          "patient_row_count_preserved": true,
+          "gender_values_nonempty": true,
+          "birthdate_format_preserved": true
+        }
+      },
+      "query_results": {
+        "Q01_patient_count": 1163.0,
+        "Q02_gender_distinct": 2.0,
+        "Q03_race_distinct": 6.0,
+        "Q04_ethnicity_distinct": 2.0,
+        "Q05_marital_distinct": 2.0,
+        "Q06_city_distinct": 253.0,
+        "Q07_state_distinct": 1.0,
+        "Q08_county_distinct": 13.0,
+        "Q09_birth_year_groups": 104.0,
+        "Q10_zip_distinct": 223.0,
+        "Q11_ssn_nonempty": 1163.0,
+        "Q12_drivers_nonempty": 1163.0,
+        "Q13_passport_nonempty": 1163.0,
+        "Q14_first_nonempty": 1163.0,
+        "Q15_last_nonempty": 1163.0,
+        "Q16_address_nonempty": 1163.0,
+        "Q17_patient_id_distinct": 1163.0,
+        "Q18_patient_id_nonempty": 1163.0,
+        "Q19_gender_count_f": 609.0,
+        "Q20_gender_count_m": 554.0
+      }
+    },
+    "original": {
+      "k_min": 1,
+      "unique_records_percent": 0.6,
+      "records_in_k_ge_2_groups_percent": 99.4,
+      "mean_relative_query_error_percent": 0.0,
+      "application_tests": {
+        "passed": 3,
+        "total": 3,
+        "pass_rate_percent": 100.0,
+        "checks": {
+          "patient_row_count_preserved": true,
+          "gender_values_nonempty": true,
+          "birthdate_format_preserved": true
+        }
+      },
+      "query_results": {
+        "Q01_patient_count": 1163.0,
+        "Q02_gender_distinct": 2.0,
+        "Q03_race_distinct": 6.0,
+        "Q04_ethnicity_distinct": 2.0,
+        "Q05_marital_distinct": 3.0,
+        "Q06_city_distinct": 256.0,
+        "Q07_state_distinct": 1.0,
+        "Q08_county_distinct": 13.0,
+        "Q09_birth_year_groups": 104.0,
+        "Q10_zip_distinct": 224.0,
+        "Q11_ssn_nonempty": 1163.0,
+        "Q12_drivers_nonempty": 948.0,
+        "Q13_passport_nonempty": 887.0,
+        "Q14_first_nonempty": 1163.0,
+        "Q15_last_nonempty": 1163.0,
+        "Q16_address_nonempty": 1163.0,
+        "Q17_patient_id_distinct": 1163.0,
+        "Q18_patient_id_nonempty": 1163.0,
+        "Q19_gender_count_f": 616.0,
+        "Q20_gender_count_m": 547.0
+      }
+    }
+  },
+  "query_count": 20,
+  "queries": [
+    "Q01_patient_count",
+    "Q02_gender_distinct",
+    "Q03_race_distinct",
+    "Q04_ethnicity_distinct",
+    "Q05_marital_distinct",
+    "Q06_city_distinct",
+    "Q07_state_distinct",
+    "Q08_county_distinct",
+    "Q09_birth_year_groups",
+    "Q10_zip_distinct",
+    "Q11_ssn_nonempty",
+    "Q12_drivers_nonempty",
+    "Q13_passport_nonempty",
+    "Q14_first_nonempty",
+    "Q15_last_nonempty",
+    "Q16_address_nonempty",
+    "Q17_patient_id_distinct",
+    "Q18_patient_id_nonempty",
+    "Q19_gender_count_f",
+    "Q20_gender_count_m"
+  ]
+}
